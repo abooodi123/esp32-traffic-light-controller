@@ -1,12 +1,16 @@
 # ESP32-S3 Traffic Light Controller
 
-A traffic light for two roads and a pedestrian crossing, built as a finite state machine on an ESP32-S3. A potentiometer sets how the green time is split between the roads, and a pedestrian request is served at the next safe moment.
+A traffic light for two roads and a pedestrian crossing. Pedestrians who are waiting cross as soon as the current green light ends, and a knob sets how the green time is shared between the roads.
 
-![Controller on a breadboard, with road B green and road A red](docs/board.jpg)
+**Built with:** C++ (Arduino), ESP32-S3, PlatformIO
 
-[Watch the demo video](docs/demo.mp4) (4x speed, no sound)
+![The two road lights changing on the breadboard](docs/demo.gif)
 
-## State machine
+*Played at 4x speed. [Watch the full demo](docs/demo.mp4) (no sound).*
+
+## How it works
+
+The controller is a state machine with six states:
 
 ```mermaid
 stateDiagram-v2

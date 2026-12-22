@@ -6,7 +6,7 @@ A traffic light for two roads and a pedestrian crossing. Pedestrians who are wai
 
 ![The two road lights changing on the breadboard](docs/demo.gif)
 
-*Played at 4x speed. [Watch the full demo](docs/demo.mp4) (no sound).*
+*Played at 4x speed. Recorded with an earlier version of the code. [Watch the full demo](docs/demo.mp4) (no sound).*
 
 ## How it works
 
